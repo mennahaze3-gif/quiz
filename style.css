@@ -80,7 +80,8 @@ header {
             padding-left: 20px;
             border-radius: 10px;
             border: 0;
-            background-color: rgba(79, 57, 246, 1);
+            background-color: #4F39F6;
+
             font-family: Plus Jakarta Sans;
             font-weight: 600;
             font-style: SemiBold;
@@ -89,6 +90,7 @@ header {
             letter-spacing: 0px;
             text-align: center;
             color: white;
+            cursor: pointer;
 
             @media screen and (min-width:0) and (max-width:767px) {
                 display: none;
@@ -202,7 +204,8 @@ header {
 
 
                 .primary {
-                    background-color: rgba(79, 57, 246, 1);
+                    background-color: #4F39F6;
+
                     padding: 13px 24px;
                     font-family: Plus Jakarta Sans;
                     font-weight: 600;
