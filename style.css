@@ -1,0 +1,648 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Plus Jakarta Sans;
+}
+
+.container {
+    width: 1140px;
+    max-width: 100%;
+    padding: 0 16px;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(226, 232, 240, 1);
+
+    @media screen and (max-width:767px) {
+        padding: 12px;
+    }
+
+    .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .logo {
+            display: flex;
+            gap: 8px;
+
+            img {
+                width: 32px;
+            }
+
+            h1 {
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 20px;
+                line-height: 28px;
+                letter-spacing: 0px;
+                text-align: center;
+                color: rgba(15, 23, 43, 1);
+
+                span {
+                    color: rgba(79, 57, 246, 1);
+                }
+            }
+        }
+
+        nav {
+            display: flex;
+            gap: 28px;
+
+
+            @media screen and (min-width:0) and (max-width:767px) {
+                display: none;
+            }
+
+            a {
+                font-family: Plus Jakarta Sans;
+                font-weight: 600;
+                font-size: 14px;
+                line-height: 20px;
+                letter-spacing: 0px;
+                text-align: center;
+                text-decoration: none;
+                color: rgba(69, 85, 108, 1);
+            }
+        }
+
+        button {
+            padding-top: 10px;
+            padding-right: 20px;
+            padding-bottom: 10px;
+            padding-left: 20px;
+            border-radius: 10px;
+            border: 0;
+            background-color: rgba(79, 57, 246, 1);
+            font-family: Plus Jakarta Sans;
+            font-weight: 600;
+            font-style: SemiBold;
+            font-size: 14px;
+            line-height: 20px;
+            letter-spacing: 0px;
+            text-align: center;
+            color: white;
+
+            @media screen and (min-width:0) and (max-width:767px) {
+                display: none;
+            }
+        }
+
+        #menuIcon {
+            display: none;
+
+            @media screen and (min-width:0) and (max-width:767px) {
+                display: flex;
+            }
+
+        }
+    }
+}
+
+#hero-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    @media screen and (max-width:767px) {
+        align-items: start;
+        padding: 64px 16px;
+    }
+
+
+    .container {
+        display: flex;
+        align-items: center;
+        gap: 48px;
+
+        @media screen and (max-width:767px) {
+            flex-wrap: wrap;
+        }
+
+        .left {
+            width: 544px;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: flex-start;
+
+            @media screen and (max-width:767px) {
+                width: 100%;
+            }
+
+            .number {
+                display: flex;
+                gap: 8px;
+                background-color: rgba(238, 242, 255, 1);
+                padding: 9px 12px;
+                border: 1px solid rgba(224, 231, 255, 1);
+                border-radius: 2rem;
+                margin-bottom: 24px;
+                align-items: start;
+
+                img {
+                    width: 12px;
+                }
+
+                p {
+                    font-family: Plus Jakarta Sans;
+                    font-weight: 700;
+                    font-style: Bold;
+                    font-size: 12px;
+                    line-height: 16px;
+                    letter-spacing: 0px;
+                    color: rgba(79, 57, 246, 1);
+                    margin-bottom: 0;
+                }
+            }
+
+            h1 {
+                font-family: Plus Jakarta Sans;
+                font-weight: 800;
+                font-style: ExtraBold;
+                font-size: 52px;
+                line-height: 58.24px;
+                letter-spacing: -1.3px;
+                color: rgba(15, 23, 43, 1);
+                margin-bottom: 20px;
+
+                @media screen and (max-width:767px) {
+                    font-size: 40px;
+                    line-height: 44.8px;
+
+                }
+            }
+
+            p {
+                font-family: Plus Jakarta Sans;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 18px;
+                line-height: 29.25px;
+                letter-spacing: 0px;
+                color: rgba(98, 116, 142, 1);
+                margin-bottom: 32px;
+            }
+
+            .buttons-holder {
+                display: flex;
+                gap: 12px;
+
+                @media screen and (max-width:767px) {
+                    flex-direction: column;
+                }
+
+
+                .primary {
+                    background-color: rgba(79, 57, 246, 1);
+                    padding: 13px 24px;
+                    font-family: Plus Jakarta Sans;
+                    font-weight: 600;
+                    font-style: SemiBold;
+                    font-size: 16px;
+                    line-height: 24px;
+                    letter-spacing: 0px;
+                    text-align: center;
+                    border: 0;
+                    border-radius: 10px;
+                    color: white;
+                    display: flex;
+                    align-items: center;
+                    gap: 8px;
+
+                }
+
+                .second {
+                    background: white;
+                    padding: 13px 24px;
+                    font-family: Plus Jakarta Sans;
+                    font-weight: 600;
+                    font-style: SemiBold;
+                    font-size: 16px;
+                    line-height: 24px;
+                    letter-spacing: 0px;
+                    text-align: center;
+                    border: 1px solid rgba(198, 210, 255, 1);
+                    border-radius: 10px;
+                    color: rgba(79, 57, 246, 1);
+                }
+            }
+
+            hr {
+                width: 100%;
+                margin-top: 40px;
+                margin-bottom: 24px;
+                border-color: rgba(241, 245, 249, 0.4);
+            }
+
+            .insights {
+                display: flex;
+                gap: 32px;
+            }
+        }
+
+        .right {
+            position: relative;
+
+            img {
+                width: 544px;
+                border-radius: 1rem;
+
+                @media screen and (max-width:767px) {
+                    width: 100%;
+                }
+            }
+
+            .content {
+                width: 250px;
+                position: absolute;
+                bottom: -40px;
+                left: -30px;
+            }
+        }
+    }
+}
+#category {
+    width: 100%;
+    background: #F1F5F9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        padding: 48px 32px;
+
+        @media screen and (max-width:767px) {
+            padding: 32px 16px;
+        }
+
+        .content {
+            p {
+                font-family: Plus Jakarta Sans;
+                font-weight: 700;
+                font-size: 11px;
+                line-height: 16.5px;
+                letter-spacing: 1.1px;
+                text-align: center;
+                text-transform: uppercase;
+                color: #90A1B9;
+            }
+        }
+
+        .cards {
+            padding-top: 32px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            justify-content: center;
+            align-items: center;
+
+            @media screen and (max-width:767px) {
+                gap: 10px;
+            }
+
+            .card {
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                gap: 6px;
+                padding: 10px 16px;
+                border-radius: 2rem;
+                border: 1px solid transparent;
+
+                @media screen and (max-width:767px) {
+                    padding: 8px 12px;
+                }
+
+                img {
+                    width: 16px;
+                    height: 16px;
+                }
+
+                p {
+                    font-family: Plus Jakarta Sans;
+                    font-weight: 600;
+                    font-size: 14px;
+                    line-height: 20px;
+                    display: flex;
+                    align-items: center;
+                    gap: 6px;
+                    margin-bottom: 0;
+
+                    @media screen and (max-width:767px) {
+                        font-size: 12px;
+                    }
+                }
+
+                .count {
+                    display: inline-flex;
+                    align-items: center;
+                    justify-content: center;
+                    min-width: 18px;
+                    height: 18px;
+                    padding: 0 5px;
+                    border-radius: 999px;
+                    font-size: 11px;
+                    font-weight: 700;
+                    color: white;
+                
+                }
+                            
+            }
+           .frontend {
+                        background-color: #F5F3FF;
+                        color: #7F22FE;
+                    }
+
+             .wordpress {
+                        background-color: #F0F9FF;
+                        color: #0084D1;
+                    }
+
+                    .leadership {
+                        background-color: #FFF7ED;
+                        color: #F54900;
+                    }
+
+                    .entrepreneurship {
+                        background-color: #ECFDF5;
+                        color: #009966;
+                    }
+
+                    .backend {
+                        background-color: #EEF2FF;
+                        color: #4F39F6;
+                    }
+        }
+    }
+    }
+    #Featured-Courses {
+    width: 100%;
+    padding: 64px 0;
+    display: flex;
+    justify-content: center;    
+    align-items: center;
+
+    @media screen and (max-width:767px) {
+        padding: 40px 0;
+    }
+
+
+    .container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .Courses-info {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 90px;
+        padding-bottom: 48px;
+
+        @media screen and (max-width:767px) {
+            flex-wrap: wrap;
+            gap: 16px;
+            padding-bottom: 32px;
+        }
+
+        .heading {
+            h1 {
+                font-family: Plus Jakarta Sans;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 38px;
+                line-height: 47.5px;
+                letter-spacing: 0px;
+                color: #0F172B;
+
+                @media screen and (max-width:767px) {
+                    font-size: 26px;
+                    line-height: 34px;
+                }
+
+            }
+
+            p {
+                font-family: Plus Jakarta Sans;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 16px;
+                line-height: 26px;
+                letter-spacing: 0px;
+                color:#62748E;
+
+                @media screen and (max-width:767px) {
+                    font-size: 14px;
+                }
+
+            }
+        }
+
+        .button {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 10px 20px;
+            border-radius: 10px;
+            border: 1px solid rgba(198, 210, 255, 1);
+            background: white;
+            font-family: Plus Jakarta Sans;
+            font-weight: 600;
+            font-size: 14px;
+            line-height: 20px;
+            color: rgba(79, 57, 246, 1);
+            cursor: pointer;
+            white-space: nowrap;
+             margin-left: auto;
+
+            span img {
+                width: 14px;
+            }
+        }
+    }
+
+    .courses-contect {
+        display: flex;
+        gap: 24px;
+        flex-wrap: wrap;
+
+        .box {
+            flex: 1 1 340px;
+            max-width: 360px;
+            border: 1px solid rgba(226, 232, 240, 1);
+            border-radius: 14px;
+            overflow: hidden;
+            background: white;
+            display: flex;
+            flex-direction: column;
+
+            .box-img {
+                width: 100%;
+                height: 190px;
+                object-fit: cover;
+            }
+
+            .box-body {
+                    padding: 20px;
+                    display: flex;
+                    flex-direction: column;
+                    flex: 1;
+
+                .tags {
+                    display: flex;
+                    gap: 8px;
+                    margin-bottom: 14px;
+
+                    .tag {
+                        padding: 4px 12px;
+                        border-radius: 999px;
+                        font-family: Plus Jakarta Sans;
+                        font-weight: 600;
+                        font-size: 12px;
+                        line-height: 16px;
+                    }
+
+                    .tag-wordpress {
+                        background-color: #DFF2FE;
+;
+                        color: #0069A8;
+
+                    }
+
+                    .tag-frontend {
+                        background-color:  #EDE9FE;
+                        color:  #7008E7;
+
+                    }
+
+                    .tag-beginner {
+                        background-color: #DCFCE7;
+                        color: #008236;
+
+                    }
+
+                    .tag-intermediate {
+                        background-color: #FEF3C6;
+
+                        color: #BB4D00;
+
+                    }
+                }
+
+                h3 {
+                    font-family: Plus Jakarta Sans;
+                    font-weight: 700;
+                    font-size: 18px;
+                    line-height: 26px;
+                    color: rgba(15, 23, 43, 1);
+                    margin-bottom: 8px;
+                }
+
+                .desc {
+                    font-family: Plus Jakarta Sans;
+                    font-weight: 400;
+                    font-size: 14px;
+                    line-height: 21px;
+                    color: #62748E;
+
+                    margin-bottom: 16px;
+                }
+
+                .meta {
+                    display: flex;
+                    gap: 16px;
+                    margin-bottom: 16px;
+
+                    span {
+                        display: flex;
+                        align-items: center;
+                        gap: 6px;
+                        font-family: Plus Jakarta Sans;
+                        font-weight: 500;
+                        font-size: 13px;
+                        color: #62748E;
+
+                        img {
+                            width: 14px;
+                            height: 14px;
+                        }
+                    }
+                }
+
+                hr {
+                    border-color: rgba(241, 245, 249, 1);
+                    margin-top: auto;
+                    margin-bottom: 16px;
+                }
+
+                .footer {
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    .instructor {
+                        display: flex;
+                        align-items: center;
+                        gap: 8px;
+
+                        img {
+                            width: 28px;
+                            height: 28px;
+                            border-radius: 50%;
+                            object-fit: cover;
+                        }
+
+                        span {
+                            font-family: Plus Jakarta Sans;
+                            font-weight: 500;
+                            font-size: 13px;
+                            color: rgba(51, 65, 85, 1);
+                        }
+                    }
+
+                    .price-cta {
+                        display: flex;
+                        align-items: center;
+                        gap: 10px;
+
+                        .price {
+                            font-family: Plus Jakarta Sans;
+                            font-weight: 700;
+                            font-size: 16px;
+                            color:  #0F172B;
+;
+                        }
+
+                        .view-course {
+                            padding: 8px 16px;
+                            border-radius: 8px;
+                            border: 0;
+                            background-color: #4F39F6;
+
+                            font-family: Plus Jakarta Sans;
+                            font-weight: 600;
+                            font-size: 13px;
+                            color: white;
+                            cursor: pointer;
+                            white-space: nowrap;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
